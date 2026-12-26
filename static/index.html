@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5f1">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <title>Fieldnotes — FastAPI demo</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="/"><span class="brand-mark">f</span>fieldnotes</a>
+      <div class="nav-right">
+        <span class="nav-note">A tiny blog, powered by FastAPI</span>
+        <a class="api-link" href="/docs">API docs ↗</a>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="eyebrow"><span class="dot"></span>A little corner of the internet</div>
+    <h1>Ideas worth<br>writing down.</h1>
+    <p class="intro">A simple blog demo showing the frontend and backend talking to each other. These posts are loaded live from the FastAPI endpoint.</p>
+    <div class="section-head">
+      <h2>Latest notes</h2>
+      <div class="section-meta">
+        <span class="count" id="post-count"></span>
+        <span class="status loading" id="status"><span class="status-dot"></span><span id="status-text">Connecting…</span></span>
+      </div>
+    </div>
+    <div class="grid" id="posts" aria-live="polite">
+      <div class="state">Fetching  from the backend…</div>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap"><span>Fieldnotes · FastAPI connection demo</span><span>Data from <code>/api/posts</code></span></div>
+  </footer>
+</body>
+</html>
